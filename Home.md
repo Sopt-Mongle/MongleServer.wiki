@@ -26,7 +26,7 @@ BASE URL
 <br>
 
 # 큐레이터(Curator)
-### [구독 중인 큐레이터 목록 조회]
+### [구독 중인 큐레이터 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EA%B5%AC%EB%8F%85-%EC%A4%91%EC%9D%B8-%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 ### [큐레이터 구독/구독 취소]
 
 <br>
