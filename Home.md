@@ -38,7 +38,7 @@ BASE URL
 ### [테마 저장하기]
 ### [문장 상세조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
 ### [문장 좋아요 누르기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%88%84%EB%A5%B4%EA%B8%B0)
-### [문장 저장하기]
+### [문장 저장하기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0)
 
 <br>
 
