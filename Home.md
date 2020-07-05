@@ -35,7 +35,7 @@ BASE URL
 ### [테마 상세보기]
 ### [테마 좋아요 누르기]
 ### [테마 저장하기]
-### [문장 상세보기]
+### [문장 상세보기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
 ### [문장 좋아요 누르기]
 ### [문장 저장하기]
 
