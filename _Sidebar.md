@@ -1,4 +1,4 @@
-- [홈](https://github.com/Sopt-Mongle/MongleServer/wiki)
+- [Home](https://github.com/Sopt-Mongle/MongleServer/wiki)
 - 메인(Main)
 
     - [일러스트 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
