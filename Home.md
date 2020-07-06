@@ -15,7 +15,7 @@ BASE URL
 # 검색(Search)
 ### [큐레이터 검색]
 ### [문장 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EA%B2%80%EC%83%89)
-### [테마 검색]
+### [테마 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EA%B2%80%EC%83%89)
 
 <br>
 
