@@ -35,7 +35,7 @@
 
 - 내 서재(My)
 
-    - [내 서재 상세보기]
+    - [내 서재 상세보기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4-%EC%84%9C%EC%9E%AC-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
     - [내 정보 수정]
     - [내가 쓴 테마 수정]
     - [내가 쓴 테마 삭제]
