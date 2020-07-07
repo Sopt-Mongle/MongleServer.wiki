@@ -26,9 +26,9 @@
 
 - 조회(Detail)
 
-    - [테마 상세보기](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
+    - [테마 상세조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
     - [테마 북마크하기](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EB%B6%81%EB%A7%88%ED%81%AC%ED%95%98%EA%B8%B0)
-    - [문장 상세보기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
+    - [문장 상세조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
     - [문장 좋아요 누르기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%88%84%EB%A5%B4%EA%B8%B0)
     - [문장 북마크하기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EB%B6%81%EB%A7%88%ED%81%AC%ED%95%98%EA%B8%B0)
 
