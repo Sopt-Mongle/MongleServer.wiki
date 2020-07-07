@@ -5,7 +5,7 @@ BASE URL
 
 ---------------------- 
 # 메인(Main)
-### [일러스트 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+### [Editor's Pick 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 ### [오늘의 문장 목록 조회]
 ### [지금 인기있는 큐레이터 목록 조회]
 ### [인기있는 테마 목록 조회]
@@ -16,6 +16,7 @@ BASE URL
 ### [큐레이터 검색]
 ### [문장 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EA%B2%80%EC%83%89)
 ### [테마 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EA%B2%80%EC%83%89)
+### [최근 검색어]
 
 <br>
 
@@ -40,6 +41,7 @@ BASE URL
 ### [문장 상세조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
 ### [문장 좋아요 누르기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%88%84%EB%A5%B4%EA%B8%B0)
 ### [문장 북마크하기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EB%B6%81%EB%A7%88%ED%81%AC%ED%95%98%EA%B8%B0)
+### [이 테마의 다른 문장 조회]
 
 <br>
 
