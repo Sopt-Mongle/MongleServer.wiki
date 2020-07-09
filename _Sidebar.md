@@ -10,7 +10,7 @@
     - [최근 3일 조회수 많은 테마 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%B5%9C%EA%B7%BC-3%EC%9D%BC-%EC%A1%B0%ED%9A%8C%EC%88%98-%EB%A7%8E%EC%9D%80-%ED%85%8C%EB%A7%88-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 - 검색(Search)
 
-    - [큐레이터 검색]
+    - [큐레이터 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EA%B2%80%EC%83%89)
     - [문장 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EA%B2%80%EC%83%89)
     - [테마 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EA%B2%80%EC%83%89)
     - [최근 검색어](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%B5%9C%EA%B7%BC-%EA%B2%80%EC%83%89%EC%96%B4)
