@@ -27,7 +27,7 @@ localhost:3000/    (아직 안나옴^____^)
 ### [테마 만들기](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 ### [문장 올리기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%98%AC%EB%A6%AC%EA%B8%B0)
 ### [제목으로 책 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%A0%9C%EB%AA%A9%EC%9C%BC%EB%A1%9C-%EC%B1%85-%EA%B2%80%EC%83%89)
-### [선택할 테마 목록 조회]
+### [선택할 테마 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%84%A0%ED%83%9D%ED%95%A0-%ED%85%8C%EB%A7%88-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 
 <br>
 
@@ -37,6 +37,7 @@ localhost:3000/    (아직 안나옴^____^)
 ### [큐레이터 상세보기](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 ### [추천 큐레이터 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%B6%94%EC%B2%9C-%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 ### [테마 속 큐레이터 목록 조회]
+
 <br>
 
 # 조회(Detail)
