@@ -29,7 +29,7 @@ localhost:3000/    (아직 안나옴^____^)
 ### [제목으로 책 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%A0%9C%EB%AA%A9%EC%9C%BC%EB%A1%9C-%EC%B1%85-%EA%B2%80%EC%83%89)
 ### [선택할 테마 목록 조회]
 
-<br>ㅇ
+<br>
 
 # 큐레이터(Curator)
 ### [구독 중인 큐레이터 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EA%B5%AC%EB%8F%85-%EC%A4%91%EC%9D%B8-%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
