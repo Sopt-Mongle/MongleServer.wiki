@@ -44,10 +44,8 @@
 
     - [내 서재 상세보기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4-%EC%84%9C%EC%9E%AC-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
     - [내 정보 수정]
-    - [내가 쓴 테마 수정]
-    - [내가 쓴 테마 삭제]
     - [내가 쓴 문장 수정]
-    - [내가 쓴 문장 삭제]
+    - [내가 쓴 문장 삭제](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4%EA%B0%80-%EC%93%B4-%EB%AC%B8%EC%9E%A5-%EC%82%AD%EC%A0%9C)
 
 - 유저(Users)
 
