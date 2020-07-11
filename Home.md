@@ -37,7 +37,7 @@ localhost:3000/    (아직 안나옴^____^)
 ### [큐레이터 상세보기](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 ### [추천 큐레이터 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%B6%94%EC%B2%9C-%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 ### [테마 속 큐레이터 목록 조회]
-### [키워드로 큐레이터 정보 조회]
+### [키워드로 큐레이터 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%82%A4%EC%9B%8C%EB%93%9C%EB%A1%9C-%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 <br>
 
 # 조회(Detail)
