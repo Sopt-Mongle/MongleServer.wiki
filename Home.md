@@ -28,6 +28,8 @@ localhost:3000/    (아직 안나옴^____^)
 ### [문장 올리기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%98%AC%EB%A6%AC%EA%B8%B0)
 ### [제목으로 책 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%A0%9C%EB%AA%A9%EC%9C%BC%EB%A1%9C-%EC%B1%85-%EA%B2%80%EC%83%89)
 ### [선택할 테마 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%84%A0%ED%83%9D%ED%95%A0-%ED%85%8C%EB%A7%88-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+### [테마 없는 문장 목록 조회]
+### [테마 없는 문장 테마 지정하기]
 
 <br>
 
