@@ -43,6 +43,7 @@
 - 내 서재(My)
 
     - [내 서재 프로필 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4-%EC%84%9C%EC%9E%AC-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)
+    - [내 서재 테마 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4-%EC%84%9C%EC%9E%AC-%ED%85%8C%EB%A7%88-%EC%A1%B0%ED%9A%8C)
     - [내 정보 수정]
     - [내가 쓴 문장 수정](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4%EA%B0%80-%EC%93%B4-%EB%AC%B8%EC%9E%A5-%EC%88%98%EC%A0%95)
     - [내가 쓴 문장 삭제](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4%EA%B0%80-%EC%93%B4-%EB%AC%B8%EC%9E%A5-%EC%82%AD%EC%A0%9C)
