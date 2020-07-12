@@ -53,7 +53,10 @@ localhost:3000/    (아직 안나옴^____^)
 <br>
 
 # 내 서재(My)
-### [내 서재 프로필](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4-%EC%84%9C%EC%9E%AC-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
+### [✔️내 서재 프로필](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4-%EC%84%9C%EC%9E%AC-%ED%94%84%EB%A1%9C%ED%95%84)
+### [내 서재 테마]
+### [내 서재 문장]
+### [내 서재 구독]
 ### [내 정보 수정]
 ### [✔️내가 쓴 문장 수정](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4%EA%B0%80-%EC%93%B4-%EB%AC%B8%EC%9E%A5-%EC%88%98%EC%A0%95)
 ### [✔️내가 쓴 문장 삭제](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%82%B4%EA%B0%80-%EC%93%B4-%EB%AC%B8%EC%9E%A5-%EC%82%AD%EC%A0%9C)
