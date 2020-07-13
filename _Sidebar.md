@@ -15,6 +15,7 @@
     - [테마 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EA%B2%80%EC%83%89)
     - [최근 검색어](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%B5%9C%EA%B7%BC-%EA%B2%80%EC%83%89%EC%96%B4)
     - [최근 검색어 전체삭제](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%B5%9C%EA%B7%BC-%EA%B2%80%EC%83%89%EC%96%B4-%EC%A0%84%EC%B2%B4%EC%82%AD%EC%A0%9C)
+    - [추천 검색어]
 
 - 작성(Post)
 
