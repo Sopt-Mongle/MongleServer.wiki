@@ -55,6 +55,6 @@
 - 유저(Users)
 
     - [회원가입](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
-    - [로그인]
+    - [로그인](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
     - [로그아웃]
     - [회원탈퇴]
