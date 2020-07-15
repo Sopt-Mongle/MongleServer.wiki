@@ -31,7 +31,7 @@ BASE URL
 ### [✔️선택할 테마 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%84%A0%ED%83%9D%ED%95%A0-%ED%85%8C%EB%A7%88-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 ### [✔️테마 없는 문장 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EC%97%86%EB%8A%94-%EB%AC%B8%EC%9E%A5-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 ### [✔️테마 없는 문장 테마 지정하기](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EC%97%86%EB%8A%94-%EB%AC%B8%EC%9E%A5-%ED%85%8C%EB%A7%88-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0)
-### [테마 이미지 조회]
+### [✔️테마 이미지 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A1%B0%ED%9A%8C)
 <br>
 
 # 큐레이터(Curator)
