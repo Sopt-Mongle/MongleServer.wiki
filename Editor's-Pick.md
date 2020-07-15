@@ -1,4 +1,4 @@
-# 일러스트 목록 조회 (/main/editorsPick)
+# Editor's Pick (/main/editorsPick)
 
 ![Screen Shot 2020-07-06 at 2 20 16 PM](https://user-images.githubusercontent.com/41534832/86558259-dbfb5200-bf93-11ea-898e-9e1fe39fbe1c.png)
 
