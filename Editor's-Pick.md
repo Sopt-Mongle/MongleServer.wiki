@@ -1,6 +1,6 @@
 # Editor's Pick (/main/editorsPick)
 
-![Screen Shot 2020-07-06 at 2 20 16 PM](https://user-images.githubusercontent.com/41534832/86558259-dbfb5200-bf93-11ea-898e-9e1fe39fbe1c.png)
+<img width="272" alt="main" src="https://user-images.githubusercontent.com/58289478/87680658-a8e96780-c7b8-11ea-894f-4c5a15c65ea5.png">
 
 # Request
 
