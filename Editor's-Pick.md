@@ -22,6 +22,7 @@
 |editorpickIdx| 에디터's pick 인덱스 |
 |illust| 컨텐츠 이미지 |
 |themeIdx| 컨텐츠에 해당하는 테마 idx |
+|sentenceNum| 테마 안에 속해있는 문장 개수 |
 
 
 
@@ -33,19 +34,22 @@
     "message": "에디터's Pick 조회 성공",
     "data": [
         {
-            "editorpickIdx": 1,
-            "illust": "1st.jpg",
-            "themeIdx": 2
+            "editorpickIdx": 7,
+            "illust": "IMG_0365.JPG",
+            "themeIdx": 28,
+            "sentenceNum": 3
         },
         {
-            "editorpickIdx": 2,
-            "illust": "2nd.jpg",
-            "themeIdx": 4
+            "editorpickIdx": 8,
+            "illust": "IMG_0370.JPG",
+            "themeIdx": 41,
+            "sentenceNum": 0
         },
         {
-            "editorpickIdx": 3,
-            "illust": "3rd.jpg",
-            "themeIdx": 1
+            "editorpickIdx": 9,
+            "illust": "IMG_0374.JPG",
+            "themeIdx": 42,
+            "sentenceNum": 1
         }
     ]
 }
