@@ -68,6 +68,6 @@ BASE URL
 ### [✔️로그인](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 ### [✔️회원탈퇴](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4)
 ### [인증 메일 전송](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%9D%B8%EC%A6%9D-%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1)
-### [비밀번호 변경]
+### [비밀번호 변경](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD)
 <br>
 
