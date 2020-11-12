@@ -12,6 +12,8 @@
 |:-------|:----------|:-----|
 |Content-Type|application/json| |
 
+_토큰 필요 없음_
+
 ***
 
 # Response
