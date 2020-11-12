@@ -5,7 +5,7 @@ BASE URL
 --------------
 
 # 메인(Main)
-### [✔️Editor's Pick 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/Editor's-Pick)
+### [✅Editor's Pick 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/Editor's-Pick)
 ### [✔️오늘의 문장 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%98%A4%EB%8A%98%EC%9D%98-%EB%AC%B8%EC%9E%A5-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 ### [✔️지금 인기있는 큐레이터 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%A7%80%EA%B8%88-%EC%9D%B8%EA%B8%B0%EC%9E%88%EB%8A%94-%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 ### [✔️오늘 하루 저장이 가장 많이 된 테마 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%98%A4%EB%8A%98-%ED%95%98%EB%A3%A8-%EC%A0%80%EC%9E%A5%EC%9D%B4-%EA%B0%80%EC%9E%A5-%EB%A7%8E%EC%9D%B4-%EB%90%9C-%ED%85%8C%EB%A7%88%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
