@@ -15,7 +15,7 @@ BASE URL
 
 
 # 검색(Search)
-### [✔️큐레이터 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EA%B2%80%EC%83%89)
+### [✅ 큐레이터 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EA%B2%80%EC%83%89)
 ### [✔️문장 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EA%B2%80%EC%83%89)
 ### [✔️테마 검색](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EA%B2%80%EC%83%89)
 ### [✔️최근 키워드](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%B5%9C%EA%B7%BC-%ED%82%A4%EC%9B%8C%EB%93%9C)
