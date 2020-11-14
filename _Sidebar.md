@@ -32,6 +32,7 @@
     - [추천 큐레이터 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%B6%94%EC%B2%9C-%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
     - [테마 속 큐레이터 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EC%86%8D-%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
     - [키워드로 큐레아터 목록 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%82%A4%EC%9B%8C%EB%93%9C%EB%A1%9C-%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+
 - 조회(Detail)
 
     - [테마 상세조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%ED%85%8C%EB%A7%88-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
@@ -40,6 +41,7 @@
     - [문장 좋아요 누르기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%88%84%EB%A5%B4%EA%B8%B0)
     - [문장 북마크하기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EB%AC%B8%EC%9E%A5-%EB%B6%81%EB%A7%88%ED%81%AC%ED%95%98%EA%B8%B0)
     - [이 테마의 다른 문장 조회](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%9D%B4-%ED%85%8C%EB%A7%88%EC%9D%98-%EB%8B%A4%EB%A5%B8-%EB%AC%B8%EC%9E%A5-%EC%A1%B0%ED%9A%8C)
+    - [신고하기](https://github.com/Sopt-Mongle/MongleServer/wiki/%EC%8B%A0%EA%B3%A0%ED%95%98%EA%B8%B0)
 
 - 내 서재(My)
 
